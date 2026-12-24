@@ -1,0 +1,6 @@
+CREATE TABLE ginasio (
+    id     BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nome   VARCHAR(100) NOT NULL,
+    cidade VARCHAR(100) NOT NULL,
+    CONSTRAINT uk_ginasio_nome UNIQUE (nome)
+);
